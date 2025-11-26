@@ -1,0 +1,776 @@
+/* Account Page Styles */
+.account-page, .orders-page, .password-page, .favorites-page, .reviews-page {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+}
+
+/* Container Responsive - Desktop Optimized */
+.container-responsive {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Breadcrumb Section */
+.breadcrumb-section {
+    background: rgba(217, 217, 217, 0.5) !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.breadcrumb-section .container, .breadcrumb-section .container-responsive {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.breadcrumb-section i.bi-house-door {
+    color: #000000;
+}
+
+.breadcrumb-section i.bi-chevron-right {
+    color: #666666;
+    font-size: 0.9rem;
+}
+
+.breadcrumb-section span {
+    color: #000000;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+}
+
+/* Account Sidebar */
+.account-sidebar {
+    border: 1px solid rgba(0, 0, 0, 0.37) !important;
+    min-height: 600px;
+}
+
+.account-sidebar .profile-image img {
+    border: 2px solid #f0f0f0;
+}
+
+.account-sidebar .user-info h5 {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+    color: #000000;
+    text-align: center;
+}
+
+.account-sidebar .user-info p {
+    font-size: 14px;
+    color: #666666;
+}
+
+.account-sidebar hr {
+    border-color: rgba(0, 0, 0, 0.37);
+    margin: 1.5rem 0;
+}
+
+/* Account Menu */
+.account-menu ul li a {
+    padding: 0.75rem 0;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    padding-left: 1rem;
+    margin-left: -1rem;
+    margin-right: -1rem;
+}
+
+.account-menu ul li a:hover {
+    background-color: #f8f9fa;
+    color: #000000 !important;
+}
+
+.account-menu ul li a.text-dark {
+    background-color: #f0f0f0;
+    font-weight: 500;
+}
+
+.account-menu ul li a span {
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 400;
+}
+
+.account-menu ul li a i {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.account-menu ul li form button {
+    border: none !important;
+    background: none !important;
+    padding: 0.75rem 0;
+    width: 100%;
+    text-align: left;
+    padding-left: 1rem;
+    margin-left: -1rem;
+    margin-right: -1rem;
+    border-radius: 8px;
+}
+
+.account-menu ul li form button:hover {
+    background-color: #f8f9fa !important;
+    color: #000000 !important;
+}
+
+/* Account Content */
+.account-content {
+    border: 1px solid rgba(0, 0, 0, 0.37) !important;
+    min-height: 600px;
+}
+
+.account-content .welcome-section h4 {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 26px;
+    color: #000000;
+}
+
+.account-content .welcome-section a {
+    font-size: 16px;
+    line-height: 20px;
+    color: #979797;
+}
+
+/* Statistics Cards */
+.stat-card {
+    background: transparent;
+    border-radius: 8px;
+}
+
+.stat-card h2 {
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 34px;
+    color: #000000;
+    margin-bottom: 0.5rem;
+}
+
+.stat-card p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    color: #000000;
+}
+
+/* Recent Orders Section */
+.recent-orders-section h5 {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+    color: #000000;
+}
+
+.recent-orders-section a {
+    font-size: 16px;
+    line-height: 20px;
+    color: #979797;
+}
+
+/* Table Styles */
+.table {
+    background: #ffffff;
+    border: none;
+}
+
+.table thead th {
+    background: #f8f9fa;
+    border-bottom: 2px solid #e6e9f4;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #5a607f;
+    padding: 12px 17px;
+}
+
+.table tbody td {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 20px;
+    color: #131523;
+    padding: 12px 17px;
+    border-bottom: 1px solid #e6e9f4;
+    vertical-align: middle;
+}
+
+.table tbody td strong {
+    font-weight: 500;
+}
+
+/* Badge Styles */
+.badge.bg-success {
+    background-color: #c4f8e2 !important;
+    color: #06a561 !important;
+    font-weight: 400;
+    font-size: 14px;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.badge.bg-danger {
+    background-color: #fa1c1c !important;
+    color: #ffffff !important;
+    font-weight: 400;
+    font-size: 14px;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.badge.bg-warning {
+    background-color: #fff3cd !important;
+    color: #856404 !important;
+    font-weight: 400;
+    font-size: 14px;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.badge.bg-info {
+    background-color: #d1ecf1 !important;
+    color: #0c5460 !important;
+    font-weight: 400;
+    font-size: 14px;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* Empty State */
+.text-center.py-5 i.display-1 {
+    font-size: 4rem;
+    color: #dee2e6;
+}
+
+.text-center.py-5 h5 {
+    font-weight: 500;
+    color: #6c757d;
+}
+
+.text-center.py-5 p {
+    color: #6c757d;
+}
+
+/* Header Styling for Account Pages */
+.home-header {
+    background: #ffffff;
+    padding: 15px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.home-header .container-responsive {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* SandyWear Logo */
+.sandywear-logo {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 1.2;
+    color: #000000;
+}
+
+.sandywear-logo a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Main Navigation */
+.main-navigation {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.main-navigation .nav-item {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.2;
+    color: #000000;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.main-navigation .nav-item:hover {
+    color: #666666;
+}
+
+/* Search Container */
+.search-container {
+    position: relative;
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+    background: rgba(217, 217, 217, 0.33);
+    border-radius: 8px;
+    padding: 8px 12px;
+    width: 180px;
+}
+
+.search-input {
+    border: none;
+    background: transparent;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    color: #000000;
+    outline: none;
+    flex: 1;
+}
+
+.search-input::placeholder {
+    color: #666666;
+}
+
+.search-button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+    margin-left: 8px;
+}
+
+/* User Icons */
+.user-icons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.icon-link {
+    display: block;
+    width: 35px;
+    height: 35px;
+    position: relative;
+}
+
+.icon-placeholder {
+    width: 100%;
+    height: 100%;
+    background: #d9d9d9;
+    border-radius: 4px;
+    position: relative;
+}
+
+.cart-count {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: #dc3545;
+    color: white;
+    border-radius: 50%;
+    width: 16px;
+    height: 16px;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Password Content Styles */
+.password-content, .orders-content {
+    border: 1px solid rgba(0, 0, 0, 0.37) !important;
+    min-height: 600px;
+}
+
+.password-header h4, .orders-header h4 {
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 36px;
+    color: #000000;
+}
+
+/* Form Styling for Password Page */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-label {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    color: rgba(0, 0, 0, 0.4);
+    margin-bottom: 8px;
+    display: block;
+}
+
+.form-control {
+    font-size: 16px;
+    padding: 12px 16px;
+    border: 1px solid #D9E1EC;
+    border-radius: 10px;
+    width: 100%;
+    font-family: 'Inter', sans-serif;
+    background: #ffffff;
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    outline: none;
+}
+
+.form-control::placeholder {
+    color: #A1A7C4;
+    font-size: 16px;
+}
+
+/* Button Styling */
+.btn-danger {
+    background-color: #D81316;
+    border-color: #D81316;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 8px 20px;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    height: 40px;
+}
+
+.btn-danger:hover {
+    background-color: #c10d10;
+}
+
+/* Primary Button Styling */
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 8px 20px;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    height: 40px;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+/* Secondary Button Styling */
+.btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 8px 20px;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    height: 40px;
+}
+
+.btn-secondary:hover {
+    background-color: #545b62;
+}
+
+/* Address Page Specific Styles */
+.addresses-content {
+    position: relative;
+    width: 100%;
+    max-width: 830px;
+    min-height: 772px;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.37) !important;
+    box-sizing: border-box;
+}
+
+/* Add Address Button - Top Right Position */
+.addresses-header .btn-danger {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: auto !important;
+    height: 40px;
+    padding: 8px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: #D81316;
+    border-color: #D81316;
+    border-radius: 8px;
+    z-index: 10;
+}
+
+.addresses-header .btn-danger:hover {
+    background-color: #c10d10;
+}
+
+/* Adjust header layout for button positioning */
+.addresses-header {
+    position: relative;
+    padding-right: 180px; /* Make space for the button */
+}
+
+.addresses-header h4 {
+    margin-bottom: 0;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+}
+
+/* Edit Profile Page Specific Styles */
+.edit-profile-content {
+    border: 1px solid rgba(0, 0, 0, 0.37) !important;
+    min-height: 600px;
+}
+
+.edit-profile-header h4 {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+}
+
+/* Override inline styles for edit profile submit button */
+.edit-profile-content .btn-danger {
+    font-size: 16px !important;
+    padding: 8px 20px !important;
+    height: 40px !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    line-height: 1.2 !important;
+}
+
+/* Avatar upload section */
+.avatar-section h6 {
+    font-weight: 500;
+    font-size: 16px;
+    color: #000000;
+}
+
+.avatar-upload-box {
+    transition: background-color 0.3s ease;
+}
+
+.avatar-upload-box:hover {
+    background-color: rgba(217, 217, 217, 0.6) !important;
+}
+
+/* Order Tabs */
+.order-tabs .nav-pills .nav-link {
+    font-size: 14px;
+    padding: 8px 16px;
+    margin-right: 8px;
+    border-radius: 20px;
+    color: #666666;
+    background: transparent;
+    border: 1px solid #dee2e6;
+}
+
+.order-tabs .nav-pills .nav-link.active {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: white;
+}
+
+/* Footer */
+.home-footer {
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 40px 0 20px;
+    margin-top: 50px;
+}
+
+.footer-company-info h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.footer-company-info p {
+    font-size: 16px;
+    line-height: 1.5;
+    max-width: 400px;
+}
+
+.footer-products h4, .footer-contact h4 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.footer-products ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-products li {
+    margin-bottom: 8px;
+}
+
+.footer-products a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.footer-products a:hover {
+    color: #cccccc;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-icon {
+    display: block;
+    width: 40px;
+    height: 40px;
+}
+
+.social-icon .icon-placeholder {
+    width: 100%;
+    height: 100%;
+    background: white;
+    border-radius: 4px;
+}
+
+.footer-line {
+    border-top: 1px solid white;
+    margin: 30px 0 15px;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container-responsive {
+        max-width: 100%;
+        padding: 0 15px;
+    }
+    
+    .home-header .container-responsive {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .main-navigation {
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+    }
+    
+    .main-navigation .nav-item {
+        font-size: 16px;
+    }
+    
+    .search-form {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .account-sidebar {
+        margin-bottom: 2rem;
+    }
+    
+    .stat-card {
+        margin-bottom: 1rem;
+    }
+    
+    .breadcrumb-section span {
+        font-size: 18px;
+    }
+    
+    .account-content .welcome-section h4 {
+        font-size: 24px;
+    }
+    
+    .account-content .welcome-section a {
+        font-size: 18px;
+    }
+    
+    .stat-card h2 {
+        font-size: 32px;
+    }
+    
+    .stat-card p {
+        font-size: 18px;
+    }
+    
+    .password-header h4, .orders-header h4 {
+        font-size: 24px;
+    }
+    
+    .btn-danger {
+        font-size: 20px;
+        padding: 12px 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .account-sidebar,
+    .account-content,
+    .password-content,
+    .orders-content {
+        padding: 1rem !important;
+    }
+    
+    .breadcrumb-section span {
+        font-size: 16px;
+    }
+    
+    .account-menu ul li a span {
+        font-size: 18px;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    
+    .sandywear-logo {
+        font-size: 24px;
+    }
+    
+    .main-navigation .nav-item {
+        font-size: 14px;
+    }
+}
+
+/* Desktop Layout Adjustments */
+@media (min-width: 1200px) {
+    .container-responsive {
+        max-width: 1140px;
+    }
+}
+
+@media (min-width: 1400px) {
+    .container-responsive {
+        max-width: 1200px;
+    }
+}

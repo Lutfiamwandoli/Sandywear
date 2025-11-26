@@ -1,0 +1,620 @@
+/* Order Detail Page - Desktop Optimized */
+.order-detail-page {
+    font-family: 'Inter', sans-serif;
+    background: #FFFFFF;
+    min-height: 100vh;
+    position: relative;
+    width: 1440px;
+    height: 2016px;
+    margin: 0 auto;
+}
+
+/* Header */
+.order-detail-header {
+    position: relative;
+    width: 100%;
+    height: 119px;
+    background: #FFFFFF;
+}
+
+/* SandyWear Logo */
+.order-detail-sandywear-logo {
+    position: absolute;
+    width: 181px;
+    height: 39px;
+    left: 49px;
+    top: 56px;
+}
+
+.order-detail-sandywear-logo a {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 39px;
+    color: #000000;
+    text-decoration: none;
+}
+
+/* Main Navigation Group */
+.order-detail-main-navigation {
+    position: absolute;
+    width: 544px;
+    height: 29px;
+    left: 339px;
+    top: 66px;
+}
+
+.order-detail-main-navigation .nav-item {
+    position: absolute;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+    text-decoration: none;
+}
+
+.order-detail-main-navigation .nav-item:nth-child(1) {
+    width: 109px;
+    height: 29px;
+    left: 0px;
+    top: 0px;
+}
+
+.order-detail-main-navigation .nav-item:nth-child(2) {
+    width: 56px;
+    height: 29px;
+    left: 144px;
+    top: 0px;
+}
+
+.order-detail-main-navigation .nav-item:nth-child(3) {
+    width: 89px;
+    height: 29px;
+    left: 235px;
+    top: 0px;
+}
+
+.order-detail-main-navigation .nav-item:nth-child(4) {
+    width: 46px;
+    height: 29px;
+    left: 359px;
+    top: 0px;
+}
+
+.order-detail-main-navigation .nav-item:nth-child(5) {
+    width: 104px;
+    height: 29px;
+    left: 440px;
+    top: 0px;
+}
+
+/* Search Container */
+.order-detail-search-container {
+    position: absolute;
+    width: 222px;
+    height: 64px;
+    left: 919px;
+    top: 55px;
+    background: rgba(217, 217, 217, 0.33);
+}
+
+.order-detail-search-form {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.order-detail-search-input {
+    position: absolute;
+    width: 46px;
+    height: 29px;
+    left: 22px;
+    top: 17px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+.order-detail-search-button {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    left: 157px;
+    top: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* User Icons */
+.order-detail-user-icons {
+    position: absolute;
+    left: 1164px;
+    top: 65px;
+    display: flex;
+    gap: 14px;
+}
+
+.order-detail-icon-link {
+    display: block;
+}
+
+.order-detail-icon-link:nth-child(1) .order-detail-icon-placeholder {
+    width: 57px;
+    height: 48px;
+    background: #ddd;
+}
+
+.order-detail-icon-link:nth-child(2) .order-detail-icon-placeholder {
+    width: 63px;
+    height: 56px;
+    background: #ddd;
+}
+
+.order-detail-icon-link:nth-child(3) .order-detail-icon-placeholder {
+    width: 57px;
+    height: 54px;
+    background: #ddd;
+}
+
+/* Breadcrumb Section */
+.order-detail-breadcrumb-section {
+    position: absolute;
+    width: 1440px;
+    height: 112px;
+    left: 0px;
+    top: 188px;
+    background: rgba(217, 217, 217, 0.5);
+}
+
+.order-detail-breadcrumb-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.order-detail-breadcrumb-container .home-icon {
+    position: absolute;
+    width: 56px;
+    height: 75px;
+    left: 112px;
+    top: 19px;
+}
+
+.order-detail-breadcrumb-container .back-icon {
+    position: absolute;
+    width: 71px;
+    height: 43px;
+    left: 268px;
+    top: 35px;
+}
+
+.order-detail-breadcrumb-container .breadcrumb-item:nth-child(3) {
+    position: absolute;
+    width: 95px;
+    height: 29px;
+    left: 182px;
+    top: 42px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+}
+
+.order-detail-breadcrumb-container .breadcrumb-current {
+    position: absolute;
+    width: 58px;
+    height: 29px;
+    left: 328px;
+    top: 42px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+}
+
+/* Main Content Layout */
+.order-detail-main-content {
+    position: absolute;
+    top: 350px;
+    left: 0;
+    width: 1440px;
+    display: flex;
+}
+
+/* Left Sidebar */
+.order-detail-sidebar {
+    position: absolute;
+    width: 387px;
+    height: 1220px;
+    left: 76px;
+    top: 0px;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.37);
+    box-sizing: border-box;
+}
+
+/* User Avatar */
+.order-detail-user-avatar {
+    position: absolute;
+    width: 146px;
+    height: 132px;
+    left: 185px;
+    top: 46px;
+    background: #D9D9D9;
+    border-radius: 50%;
+}
+
+/* User Info */
+.order-detail-user-info {
+    position: absolute;
+    width: 198px;
+    height: 88px;
+    left: 167px;
+    top: 216px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    text-align: center;
+    color: #000000;
+}
+
+/* User Divider */
+.order-detail-user-divider {
+    position: absolute;
+    width: 331px;
+    height: 0px;
+    left: 104px;
+    top: 318px;
+    border: 1px solid rgba(0, 0, 0, 0.37);
+}
+
+/* Sidebar Menu */
+.order-detail-sidebar-menu {
+    position: absolute;
+    width: 163px;
+    height: 802px;
+    left: 223px;
+    top: 368px;
+}
+
+.order-detail-menu-item {
+    display: block;
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.5);
+    margin-bottom: 70px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 39px;
+}
+
+.order-detail-menu-item.active {
+    color: #000000;
+}
+
+/* Menu Icons */
+.order-detail-menu-icon {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    left: 139px;
+    background: #ddd;
+}
+
+.order-detail-menu-icon:nth-child(1) { top: 362px; }
+.order-detail-menu-icon:nth-child(2) { top: 471px; }
+.order-detail-menu-icon:nth-child(3) { top: 577px; }
+.order-detail-menu-icon:nth-child(4) { top: 686px; }
+.order-detail-menu-icon:nth-child(5) { top: 804px; }
+.order-detail-menu-icon:nth-child(6) { top: 913px; }
+.order-detail-menu-icon:nth-child(7) { top: 1022px; }
+.order-detail-menu-icon:nth-child(8) { top: 1124px; }
+
+/* Right Content Area */
+.order-detail-content {
+    position: absolute;
+    width: 773px;
+    height: 821px;
+    left: 541px;
+    top: 0px;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.37);
+    box-sizing: border-box;
+}
+
+/* Order Details Title */
+.order-detail-title {
+    position: absolute;
+    width: 210px;
+    height: 16px;
+    left: 590px;
+    top: 75px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+}
+
+/* Order Summary Container */
+.order-detail-container-box {
+    position: relative;
+    margin: 30px;
+}
+
+/* Order Summary Header */
+.order-detail-summary-header {
+    position: absolute;
+    width: 606px;
+    height: 51px;
+    left: 552px;
+    top: 505px;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 131px 106px 84px 112px;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.order-detail-summary-header span {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 15px;
+    color: #7A7A7A;
+}
+
+/* Order Summary Data */
+.order-detail-summary-data {
+    position: absolute;
+    left: 552px;
+    top: 556px;
+    display: grid;
+    grid-template-columns: 131px 106px 84px 112px;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.order-detail-summary-data span {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 15px;
+    color: #8C8C8B;
+}
+
+/* Product Header */
+.order-detail-product-header {
+    position: absolute;
+    width: 607px;
+    height: 3px;
+    left: 590px;
+    top: 1111px;
+    display: grid;
+    grid-template-columns: 58px 46px 63px 47px;
+    gap: 20px;
+    padding: 15px 20px;
+}
+
+.order-detail-product-header span {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 15px;
+    color: #6E6F6D;
+}
+
+/* Product Items */
+.order-detail-product-item {
+    position: relative;
+    margin-bottom: 20px;
+    padding: 15px 20px;
+    border-bottom: 1px solid #EAEAEA;
+}
+
+.order-detail-product-image {
+    position: absolute;
+    width: 33px;
+    height: 33px;
+    background: #ddd;
+    border-radius: 2px;
+}
+
+.order-detail-product-name {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 8.1px;
+    line-height: 10px;
+    color: #929392;
+}
+
+.order-detail-product-sku {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 8.7px;
+    line-height: 11px;
+    color: #C0C2C1;
+}
+
+.order-detail-product-price,
+.order-detail-product-quantity,
+.order-detail-product-subtotal {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 8.4px;
+    line-height: 10px;
+    color: #868684;
+}
+
+/* Cancel Button */
+.order-detail-cancel-btn {
+    width: 36px;
+    height: 19px;
+    background: #F41A5F;
+    border: 1px solid #C42F62;
+    border-radius: 1px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 7.1px;
+    line-height: 9px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+/* Footer */
+.order-detail-footer {
+    position: absolute;
+    width: 1487px;
+    height: 412px;
+    left: -11px;
+    top: 1604px;
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.order-detail-footer-company {
+    position: absolute;
+    width: 547px;
+    height: 97px;
+    left: 98px;
+    top: 70px;
+}
+
+.order-detail-footer-company h3,
+.order-detail-footer-company p {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 29px;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.order-detail-footer-products {
+    position: absolute;
+    width: 90px;
+    height: 220px;
+    left: 784px;
+    top: 63px;
+}
+
+.order-detail-footer-products h4 {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 29px;
+    color: #FFFFFF;
+    margin: 0 0 20px 0;
+}
+
+.order-detail-footer-products ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.order-detail-footer-products li {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 29px;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+}
+
+.order-detail-footer-contact {
+    position: absolute;
+    width: 165px;
+    height: 29px;
+    left: 1094px;
+    top: 63px;
+}
+
+.order-detail-footer-contact h4 {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 29px;
+    color: #FFFFFF;
+    margin: 0 0 20px 0;
+}
+
+.order-detail-social-icons {
+    position: absolute;
+    width: 170px;
+    height: 62.88px;
+    left: 1094px;
+    top: 126px;
+    display: flex;
+    gap: 70px;
+}
+
+.order-detail-social-icon {
+    width: 49px;
+    height: 40px;
+    background: #FFFFFF;
+}
+
+.order-detail-footer-line {
+    position: absolute;
+    width: 1512.13px;
+    height: 0px;
+    left: -36px;
+    top: 328px;
+    border: 1px solid #FFFFFF;
+}
+
+.order-detail-copyright {
+    position: absolute;
+    width: 239px;
+    height: 32px;
+    left: 579px;
+    top: 350px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 32px;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+/* Responsive - Desktop Only */
+@media (max-width: 1439px) {
+    .order-detail-page {
+        width: 100%;
+        max-width: 1440px;
+    }
+}

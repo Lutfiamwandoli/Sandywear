@@ -1,0 +1,14 @@
+/* Review Pesanan */
+
+.modal-dialog {
+    max-width: 900px;
+}
+
+.rating {
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.rating .bi-star-fill {
+    color: #ffc107;
+}

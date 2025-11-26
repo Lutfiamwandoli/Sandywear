@@ -1,0 +1,340 @@
+/* Navbar Component Styles */
+
+/* Main Layout Navbar (Bootstrap-based) */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+
+/* Responsive Navbar Base Styles */
+.navbar-responsive {
+    width: 100%;
+    background: #FFFFFF;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 1rem 0;
+}
+
+.navbar-responsive .container-responsive {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.sandywear-logo {
+    flex-shrink: 0;
+}
+
+.sandywear-logo a {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #000000;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.sandywear-logo a:hover {
+    color: #D81316;
+}
+
+.main-navigation {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.nav-item {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    color: #000000;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+    padding: 0.5rem 0;
+}
+
+.nav-item:hover,
+.nav-item:active {
+    color: #D81316;
+}
+
+.search-container {
+    flex-shrink: 0;
+    min-width: 200px;
+}
+
+.search-form {
+    position: relative;
+    width: 100%;
+    height: 2.5rem;
+    background: rgba(217, 217, 217, 0.33);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+}
+
+.search-input {
+    flex: 1;
+    padding: 0.5rem 2.5rem 0.5rem 1rem;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    color: #000000;
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+.search-input::placeholder {
+    color: #666;
+}
+
+.search-button {
+    position: absolute;
+    right: 0.5rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.search-button:hover {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.user-icons {
+    display: flex;
+    gap: 0.75rem;
+    flex-shrink: 0;
+}
+
+.icon-link {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    display: block;
+}
+
+.icon-link:hover {
+    transform: scale(1.1);
+}
+
+.icon-link .icon-placeholder {
+    width: 2rem;
+    height: 2rem;
+    background: #ccc;
+    border-radius: 4px;
+}
+
+.favorite-icon .icon-placeholder {
+    width: 2.2rem;
+    height: 2.2rem;
+}
+
+.cart-icon .icon-placeholder {
+    width: 2rem;
+    height: 2rem;
+}
+
+/* Auth Page Navbars */
+.auth-header {
+    width: 100%;
+    background: #FFFFFF;
+    padding: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.auth-header .container-responsive {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.auth-logo {
+    flex-shrink: 0;
+}
+
+.auth-logo a {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #000000;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.auth-logo a:hover {
+    color: #D81316;
+}
+
+.auth-nav {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.auth-nav .nav-item {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    color: #000000;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+}
+
+.auth-nav .nav-item:hover {
+    color: #D81316;
+}
+
+.auth-search {
+    flex-shrink: 0;
+    min-width: 200px;
+}
+
+.auth-search .search-form {
+    position: relative;
+    width: 100%;
+    height: 2.5rem;
+    background: rgba(217, 217, 217, 0.33);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+}
+
+.auth-search .search-input {
+    flex: 1;
+    padding: 0.5rem 2.5rem 0.5rem 1rem;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    color: #000000;
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+.auth-search .search-input::placeholder {
+    color: #666;
+}
+
+.auth-search .search-button {
+    position: absolute;
+    right: 0.5rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.auth-search .search-button:hover {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.auth-user-icons {
+    display: flex;
+    gap: 0.75rem;
+    flex-shrink: 0;
+}
+
+.auth-user-icons .user-icon {
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.auth-user-icons .user-icon:hover {
+    transform: scale(1.1);
+}
+
+.icon-account,
+.icon-favorite,
+.icon-cart {
+    width: 2rem;
+    height: 2rem;
+    background: #ccc;
+    border-radius: 4px;
+}
+
+/* Cart Count Badge */
+.cart-count {
+    position: absolute;
+    top: -0.5rem;
+    right: -0.5rem;
+    background: #D81316;
+    color: white;
+    border-radius: 50%;
+    width: 1.25rem;
+    height: 1.25rem;
+    font-size: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+}
+
+/* Responsive Design for Navbar */
+@media (max-width: 768px) {
+    .navbar-responsive .container-responsive,
+    .auth-header .container-responsive {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+    }
+    
+    .main-navigation,
+    .auth-nav {
+        justify-content: center;
+        order: 3;
+        width: 100%;
+    }
+    
+    .search-container,
+    .auth-search {
+        order: 2;
+        width: 100%;
+        min-width: auto;
+    }
+    
+    .user-icons,
+    .auth-user-icons {
+        justify-content: center;
+        order: 4;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-navigation,
+    .auth-nav {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .nav-item {
+        text-align: center;
+        padding: 0.75rem;
+    }
+    
+    .user-icons,
+    .auth-user-icons {
+        gap: 0.5rem;
+    }
+    
+    .sandywear-logo a,
+    .auth-logo a {
+        font-size: 1.25rem;
+    }
+}

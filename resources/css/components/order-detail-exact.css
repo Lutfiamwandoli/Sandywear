@@ -1,0 +1,957 @@
+/* Detail Pesanan - Exact CSS Specification */
+.order-detail-page {
+    position: relative;
+    width: 1440px;
+    height: 2016px;
+    background: #FFFFFF;
+    margin: 0 auto;
+    font-family: 'Inter', sans-serif;
+}
+
+/* SandyWear Logo */
+.order-detail-sandywear-logo {
+    position: absolute;
+    width: 181px;
+    height: 39px;
+    left: 49px;
+    top: 56px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 39px;
+    color: #000000;
+}
+
+.order-detail-sandywear-logo a {
+    color: #000000;
+    text-decoration: none;
+}
+
+/* Navigation Group 1 */
+.order-detail-nav-group {
+    position: absolute;
+    width: 544px;
+    height: 29px;
+    left: 339px;
+    top: 66px;
+}
+
+/* Beranda */
+.order-detail-nav-beranda {
+    position: absolute;
+    width: 109px;
+    height: 29px;
+    left: 339px;
+    top: 66px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+    text-decoration: none;
+}
+
+/* Topi */
+.order-detail-nav-topi {
+    position: absolute;
+    width: 56px;
+    height: 29px;
+    left: 483px;
+    top: 66px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+    text-decoration: none;
+}
+
+/* Sandal */
+.order-detail-nav-sandal {
+    position: absolute;
+    width: 89px;
+    height: 29px;
+    left: 574px;
+    top: 66px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+    text-decoration: none;
+}
+
+/* Tas */
+.order-detail-nav-tas {
+    position: absolute;
+    width: 46px;
+    height: 29px;
+    left: 698px;
+    top: 66px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+    text-decoration: none;
+}
+
+/* Dompet */
+.order-detail-nav-dompet {
+    position: absolute;
+    width: 104px;
+    height: 29px;
+    left: 779px;
+    top: 66px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+    text-decoration: none;
+}
+
+/* Search Rectangle */
+.order-detail-search-rectangle {
+    position: absolute;
+    width: 222px;
+    height: 64px;
+    left: 919px;
+    top: 55px;
+    background: rgba(217, 217, 217, 0.33);
+}
+
+/* Search Text */
+.order-detail-search-text {
+    position: absolute;
+    width: 46px;
+    height: 29px;
+    left: 941px;
+    top: 72px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+}
+
+/* Search Icon */
+.order-detail-search-icon {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    left: 1076px;
+    top: 67px;
+}
+
+.order-detail-search-icon .vector {
+    position: absolute;
+    left: 12.5%;
+    right: 12.5%;
+    top: 12.5%;
+    bottom: 12.5%;
+    background: #000000;
+}
+
+/* Account Icon */
+.order-detail-account-icon {
+    position: absolute;
+    width: 57px;
+    height: 48px;
+    left: 1164px;
+    top: 65px;
+    background: #ddd;
+}
+
+/* Favorite Icon */
+.order-detail-favorite-icon {
+    position: absolute;
+    width: 63px;
+    height: 56px;
+    left: 1235px;
+    top: 65px;
+    background: #ddd;
+}
+
+/* Shopping Cart Icon */
+.order-detail-cart-icon {
+    position: absolute;
+    width: 57px;
+    height: 54px;
+    left: 1312px;
+    top: 66px;
+    background: #ddd;
+}
+
+/* Breadcrumb Rectangle */
+.order-detail-breadcrumb-rectangle {
+    position: absolute;
+    width: 1440px;
+    height: 112px;
+    left: 0px;
+    top: 188px;
+    background: rgba(217, 217, 217, 0.5);
+}
+
+/* Home Icon */
+.order-detail-home-icon {
+    position: absolute;
+    width: 56px;
+    height: 75px;
+    left: 112px;
+    top: 207px;
+    background: #ddd;
+}
+
+/* Back Icon */
+.order-detail-back-icon {
+    position: absolute;
+    width: 71px;
+    height: 43px;
+    left: 268px;
+    top: 223px;
+    background: #ddd;
+}
+
+/* Beranda Breadcrumb */
+.order-detail-breadcrumb-beranda {
+    position: absolute;
+    width: 95px;
+    height: 29px;
+    left: 182px;
+    top: 230px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+}
+
+/* Pesanan Breadcrumb */
+.order-detail-breadcrumb-pesanan {
+    position: absolute;
+    width: 97px;
+    height: 29px;
+    left: 430px;
+    top: 230px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+}
+
+/* Sidebar Rectangle */
+.order-detail-sidebar-rectangle {
+    box-sizing: border-box;
+    position: absolute;
+    width: 387px;
+    height: 1220px;
+    left: 76px;
+    top: 350px;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.37);
+}
+
+/* User Avatar */
+.order-detail-user-avatar {
+    position: absolute;
+    width: 146px;
+    height: 132px;
+    left: 185px;
+    top: 396px;
+    background: #D9D9D9;
+    border-radius: 50%;
+}
+
+/* User Info */
+.order-detail-user-info {
+    position: absolute;
+    width: 198px;
+    height: 88px;
+    left: 167px;
+    top: 566px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    text-align: center;
+    color: #000000;
+}
+
+/* User Divider Line */
+.order-detail-user-divider {
+    position: absolute;
+    width: 331px;
+    height: 0px;
+    left: 104px;
+    top: 668px;
+    border: 1px solid rgba(0, 0, 0, 0.37);
+}
+
+/* Sidebar Menu Text */
+.order-detail-sidebar-menu {
+    position: absolute;
+    width: 163px;
+    height: 802px;
+    left: 223px;
+    top: 718px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 39px;
+    color: rgba(0, 0, 0, 0.5);
+}
+
+/* Menu Icons */
+.order-detail-menu-icon-user {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    left: 139px;
+    top: 712px;
+    background: #ddd;
+}
+
+.order-detail-menu-icon-pass {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    left: 139px;
+    top: 821px;
+    background: #ddd;
+}
+
+.order-detail-menu-icon-favorite {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    left: 139px;
+    top: 927px;
+    background: #ddd;
+}
+
+.order-detail-menu-icon-chat {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    left: 140px;
+    top: 1036px;
+    background: #ddd;
+}
+
+.order-detail-menu-icon-location {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    left: 139px;
+    top: 1154px;
+    background: #ddd;
+}
+
+.order-detail-menu-icon-pen {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    left: 139px;
+    top: 1263px;
+    background: #ddd;
+}
+
+.order-detail-menu-icon-lock {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    left: 139px;
+    top: 1372px;
+    background: #ddd;
+}
+
+.order-detail-menu-icon-logout {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    left: 139px;
+    top: 1474px;
+    background: #ddd;
+}
+
+/* Content Rectangle */
+.order-detail-content-rectangle {
+    box-sizing: border-box;
+    position: absolute;
+    width: 773px;
+    height: 821px;
+    left: 541px;
+    top: 350px;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.37);
+}
+
+/* Order Details Title */
+.order-detail-title {
+    position: absolute;
+    width: 210px;
+    height: 16px;
+    right: 637px;
+    bottom: 1572px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 29px;
+    display: flex;
+    align-items: center;
+    color: #000000;
+}
+
+/* Order Summary Header */
+.order-detail-summary-header {
+    box-sizing: border-box;
+    position: absolute;
+    width: 606px;
+    height: 51px;
+    right: 243px;
+    bottom: 1496px;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* Order Number Header */
+.order-detail-order-number-header {
+    position: absolute;
+    width: 131px;
+    height: 12px;
+    right: 467px;
+    bottom: 33px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 15px;
+    display: flex;
+    align-items: center;
+    color: #7A7A7A;
+}
+
+/* Date Header */
+.order-detail-date-header {
+    position: absolute;
+    width: 72px;
+    height: 11px;
+    right: 318px;
+    bottom: 33px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 15px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #646463;
+}
+
+/* Total Header */
+.order-detail-total-header {
+    position: absolute;
+    width: 65px;
+    height: 12px;
+    right: 179px;
+    bottom: 30px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 15px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #646463;
+}
+
+/* Status Header */
+.order-detail-status-header {
+    position: absolute;
+    width: 55px;
+    height: 12px;
+    right: 55px;
+    bottom: 30px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 15px;
+    display: flex;
+    align-items: center;
+    color: #646463;
+}
+
+/* Order Data */
+.order-detail-order-number {
+    position: absolute;
+    width: 131px;
+    height: 11px;
+    right: 467px;
+    bottom: 9px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 15px;
+    display: flex;
+    align-items: center;
+    color: #8C8C8B;
+}
+
+.order-detail-date {
+    position: absolute;
+    width: 106px;
+    height: 12px;
+    right: 276px;
+    bottom: 8px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 15px;
+    display: flex;
+    align-items: center;
+    color: #89898A;
+}
+
+.order-detail-total {
+    position: absolute;
+    width: 84px;
+    height: 11px;
+    right: 142px;
+    bottom: 9px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 17px;
+    display: flex;
+    align-items: center;
+    color: #969696;
+}
+
+.order-detail-status {
+    position: absolute;
+    width: 112px;
+    height: 12px;
+    right: -1px;
+    bottom: 8px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 15px;
+    display: flex;
+    align-items: center;
+    color: #969696;
+}
+
+/* Product Table Headers */
+.order-detail-product-header {
+    position: absolute;
+    width: 607px;
+    height: 3px;
+    right: 242px;
+    bottom: 1461px;
+}
+
+.order-detail-product-label {
+    position: absolute;
+    width: 58px;
+    height: 12px;
+    right: 789px;
+    bottom: 1469px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 15px;
+    display: flex;
+    align-items: center;
+    color: #6E6F6D;
+}
+
+.order-detail-price-label {
+    position: absolute;
+    width: 46px;
+    height: 12px;
+    right: 385px;
+    bottom: 1465px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 15px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #6E6F6D;
+}
+
+.order-detail-quantity-label {
+    position: absolute;
+    width: 63px;
+    height: 13px;
+    right: 314px;
+    bottom: 1464px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 15px;
+    display: flex;
+    align-items: center;
+    color: #747572;
+}
+
+.order-detail-subtotal-label {
+    position: absolute;
+    width: 47px;
+    height: 12px;
+    right: 259px;
+    bottom: 1464px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 15px;
+    display: flex;
+    align-items: center;
+    color: #757674;
+}
+
+/* Product Items */
+.order-detail-product-image-1 {
+    position: absolute;
+    width: 33px;
+    height: 33px;
+    right: 813px;
+    bottom: 1422px;
+    background: #ddd;
+    border-radius: 2.5px 1px 0px 0px;
+}
+
+.order-detail-product-name-1 {
+    position: absolute;
+    width: 197px;
+    height: 13px;
+    right: 607px;
+    bottom: 1442px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 8.1px;
+    line-height: 10px;
+    display: flex;
+    align-items: center;
+    color: #929392;
+}
+
+.order-detail-product-sku-1 {
+    position: absolute;
+    width: 148px;
+    height: 13px;
+    right: 656px;
+    bottom: 1423px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 8.7px;
+    line-height: 11px;
+    display: flex;
+    align-items: center;
+    color: #C0C2C1;
+}
+
+.order-detail-product-price-1 {
+    position: absolute;
+    width: 45px;
+    height: 12px;
+    right: 382px;
+    bottom: 1428px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 8.4px;
+    line-height: 10px;
+    display: flex;
+    align-items: center;
+    color: #868684;
+}
+
+.order-detail-product-quantity-1 {
+    position: absolute;
+    width: 6px;
+    height: 11px;
+    right: 349px;
+    bottom: 1429px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 9.6px;
+    line-height: 12px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #7D7D7D;
+}
+
+.order-detail-product-subtotal-1 {
+    position: absolute;
+    width: 45px;
+    height: 12px;
+    right: 255px;
+    bottom: 1431px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 8.4px;
+    line-height: 10px;
+    display: flex;
+    align-items: center;
+    color: #868684;
+}
+
+/* Cancel Buttons */
+.order-detail-cancel-button-1 {
+    box-sizing: border-box;
+    position: absolute;
+    width: 36px;
+    height: 19px;
+    right: 1px;
+    bottom: 0px;
+    background: #F41A5F;
+    border: 1px solid #C42F62;
+    border-radius: 1px;
+}
+
+.order-detail-cancel-text-1 {
+    position: absolute;
+    width: 36px;
+    height: 11px;
+    right: -4px;
+    bottom: 5px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 7.1px;
+    line-height: 9px;
+    display: flex;
+    align-items: center;
+    color: #FFFFFF;
+}
+
+/* Product 2 */
+.order-detail-product-image-2 {
+    position: absolute;
+    width: 33px;
+    height: 34px;
+    right: 813px;
+    bottom: 1377px;
+    background: #ddd;
+    border-radius: 2.25px;
+}
+
+.order-detail-product-name-2 {
+    position: absolute;
+    width: 161px;
+    height: 13px;
+    right: 643px;
+    bottom: 1397px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 7.7px;
+    line-height: 9px;
+    display: flex;
+    align-items: center;
+    color: #989998;
+}
+
+.order-detail-product-sku-2 {
+    position: absolute;
+    width: 127px;
+    height: 11px;
+    right: 677px;
+    bottom: 1380px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 8.7px;
+    line-height: 11px;
+    display: flex;
+    align-items: center;
+    color: #C0C2C1;
+}
+
+/* Total Section */
+.order-detail-total-label {
+    position: absolute;
+    width: 20px;
+    height: 12px;
+    right: 397px;
+    bottom: 1327px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 7.9px;
+    line-height: 10px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #737373;
+}
+
+.order-detail-total-amount {
+    position: absolute;
+    width: 45px;
+    height: 11px;
+    right: 254px;
+    bottom: 1326px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 8.8px;
+    line-height: 11px;
+    display: flex;
+    align-items: center;
+    color: #939391;
+}
+
+/* Footer Rectangle */
+.order-detail-footer-rectangle {
+    position: absolute;
+    width: 1487px;
+    height: 412px;
+    left: -11px;
+    top: 1604px;
+    background: rgba(0, 0, 0, 0.8);
+}
+
+/* Footer Company Info */
+.order-detail-footer-company {
+    position: absolute;
+    width: 547px;
+    height: 97px;
+    left: 98px;
+    top: 1674px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 29px;
+    color: #FFFFFF;
+}
+
+/* Footer Products */
+.order-detail-footer-products {
+    position: absolute;
+    width: 90px;
+    height: 220px;
+    left: 784px;
+    top: 1667px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 29px;
+    color: #FFFFFF;
+}
+
+/* Footer Contact */
+.order-detail-footer-contact {
+    position: absolute;
+    width: 165px;
+    height: 29px;
+    left: 1094px;
+    top: 1667px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 29px;
+    color: #FFFFFF;
+}
+
+/* Social Icons Frame */
+.order-detail-social-frame {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 70px;
+    position: absolute;
+    width: 170px;
+    height: 62.88px;
+    left: 1094px;
+    top: 1730px;
+}
+
+.order-detail-instagram-icon {
+    width: 49px;
+    height: 40px;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+    background: #FFFFFF;
+}
+
+.order-detail-whatsapp-icon {
+    width: 48px;
+    height: 38px;
+    flex: none;
+    order: 1;
+    flex-grow: 0;
+    background: #FFFFFF;
+}
+
+/* Footer Line */
+.order-detail-footer-line {
+    position: absolute;
+    width: 1512.13px;
+    height: 0px;
+    left: -36px;
+    top: 1932px;
+    border: 1px solid #FFFFFF;
+}
+
+/* Copyright */
+.order-detail-copyright {
+    position: absolute;
+    width: 239px;
+    height: 32px;
+    left: 579px;
+    top: 1954px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 32px;
+    color: #FFFFFF;
+}
+
+/* Responsive - Desktop Only */
+@media (max-width: 1439px) {
+    .order-detail-page {
+        width: 100%;
+        max-width: 1440px;
+    }
+}

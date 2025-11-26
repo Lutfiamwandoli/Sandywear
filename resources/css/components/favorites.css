@@ -1,0 +1,320 @@
+/* Favorites Page Styles */
+.favorites-page {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+}
+
+/* Breadcrumb Section */
+.favorites-page .breadcrumb-section {
+    background: rgba(217, 217, 217, 0.5) !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.favorites-page .breadcrumb-section .container {
+    max-width: 1440px;
+}
+
+.favorites-page .breadcrumb-section i.bi-house-door {
+    color: #000000;
+}
+
+.favorites-page .breadcrumb-section i.bi-chevron-right {
+    color: #666666;
+    font-size: 0.9rem;
+}
+
+.favorites-page .breadcrumb-section span,
+.favorites-page .breadcrumb-section a {
+    color: #000000;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+}
+
+/* Favorites Content */
+.favorites-content {
+    border: 1px solid rgba(0, 0, 0, 0.37) !important;
+    min-height: 600px;
+}
+
+.favorites-content .favorites-header h4 {
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 36px;
+    color: #000000;
+}
+
+/* Favorites Grid */
+.favorites-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(268px, 1fr));
+    gap: 2rem;
+    padding: 2rem 0;
+}
+
+/* Favorite Item */
+.favorite-item {
+    position: relative;
+    max-width: 268px;
+    margin: 0 auto;
+}
+
+.favorite-card {
+    position: relative;
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.favorite-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Favorite Image */
+.favorite-image {
+    position: relative;
+    width: 268px;
+    height: 430px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #D9D9D9;
+}
+
+.favorite-image .product-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.favorite-image .placeholder-image {
+    width: 100%;
+    height: 100%;
+    background: #f5f5f5;
+    border: 2px dashed #ddd;
+    border-radius: 20px;
+    color: #999;
+    font-size: 16px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Delete Button */
+.delete-button {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 10;
+}
+
+.btn-delete-favorite {
+    width: 53px;
+    height: 50.46px;
+    background: #FFFFFF;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-delete-favorite:hover {
+    background: #f8f9fa;
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-delete-favorite i {
+    font-size: 18px;
+    color: #dc3545;
+}
+
+/* Favorite Info */
+.favorite-info {
+    padding: 1rem 0;
+}
+
+.favorite-info .product-name {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.favorite-info .product-price {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    color: #000000;
+    text-align: center;
+    margin: 0;
+}
+
+/* Empty State */
+.empty-favorites {
+    padding: 4rem 2rem;
+}
+
+.empty-favorites i.display-1 {
+    font-size: 4rem;
+    color: #dee2e6;
+}
+
+.empty-favorites h5 {
+    font-weight: 500;
+    color: #6c757d;
+    font-size: 1.5rem;
+}
+
+.empty-favorites p {
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+
+.empty-favorites .btn-primary {
+    background-color: #D81316;
+    border-color: #D81316;
+    padding: 0.75rem 2rem;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.empty-favorites .btn-primary:hover {
+    background-color: #b8111a;
+    border-color: #b8111a;
+    transform: translateY(-2px);
+}
+
+/* Account Sidebar - Favorites Active State */
+.account-sidebar .account-menu ul li a.text-dark {
+    background-color: #f0f0f0;
+    font-weight: 500;
+    color: #000000 !important;
+}
+
+.account-sidebar .account-menu ul li a.text-dark i {
+    color: #D81316;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .favorites-grid {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .favorite-image {
+        width: 240px;
+        height: 380px;
+    }
+}
+
+@media (max-width: 768px) {
+    .favorites-page .breadcrumb-section span,
+    .favorites-page .breadcrumb-section a {
+        font-size: 18px;
+    }
+    
+    .favorites-content .favorites-header h4 {
+        font-size: 24px;
+    }
+    
+    .favorites-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 1rem 0;
+    }
+    
+    .favorite-item {
+        max-width: 100%;
+    }
+    
+    .favorite-image {
+        width: 100%;
+        height: 300px;
+    }
+    
+    .favorite-info .product-name {
+        font-size: 20px;
+    }
+    
+    .favorite-info .product-price {
+        font-size: 18px;
+    }
+    
+    .empty-favorites {
+        padding: 2rem 1rem;
+    }
+    
+    .empty-favorites h5 {
+        font-size: 1.25rem;
+    }
+    
+    .empty-favorites p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .favorites-page .breadcrumb-section span,
+    .favorites-page .breadcrumb-section a {
+        font-size: 16px;
+    }
+    
+    .favorites-content {
+        padding: 1rem !important;
+    }
+    
+    .favorites-content .favorites-header h4 {
+        font-size: 20px;
+    }
+    
+    .favorite-image {
+        height: 250px;
+    }
+    
+    .favorite-info .product-name {
+        font-size: 18px;
+    }
+    
+    .favorite-info .product-price {
+        font-size: 16px;
+    }
+    
+    .btn-delete-favorite {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .btn-delete-favorite i {
+        font-size: 16px;
+    }
+}
+
+/* Animation for removing items */
+.favorite-item.removing {
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.3s ease;
+}
+
+/* Loading state */
+.favorites-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+}
+
+.favorites-loading .spinner-border {
+    color: #D81316;
+}

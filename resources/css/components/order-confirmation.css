@@ -1,0 +1,479 @@
+/* Order Confirmation Page CSS - Desktop Optimized */
+
+.order-confirmation-page {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #FFFFFF;
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Container for desktop optimization */
+.confirmation-container-responsive {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    padding: 0 20px;
+}
+
+/* Header Section */
+.confirmation-header {
+    position: relative;
+    width: 100%;
+    height: 120px;
+    background: #FFFFFF;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    z-index: 100;
+}
+
+.confirmation-header .confirmation-container-responsive {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+/* SandyWear Logo */
+.confirmation-sandywear-logo {
+    flex-shrink: 0;
+}
+
+.confirmation-sandywear-logo a {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+    text-decoration: none;
+}
+
+/* Main Navigation */
+.confirmation-main-navigation {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.confirmation-main-navigation .nav-item {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+    color: #000000;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.confirmation-main-navigation .nav-item:hover {
+    color: #D81316;
+}
+
+/* Search Container */
+.confirmation-search-container {
+    flex-shrink: 0;
+    min-width: 180px;
+}
+
+.confirmation-search-form {
+    position: relative;
+    width: 180px;
+    height: 48px;
+    background: rgba(217, 217, 217, 0.33);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+}
+
+.confirmation-search-input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    font-family: 'Inter';
+    font-size: 18px;
+    color: #000000;
+    outline: none;
+}
+
+.confirmation-search-input::placeholder {
+    color: #666;
+}
+
+.confirmation-search-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    margin-left: auto;
+}
+
+.confirmation-search-button .material-symbols-outlined {
+    font-size: 30px;
+    color: #000000;
+}
+
+/* User Icons */
+.confirmation-user-icons {
+    display: flex;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+.confirmation-icon-link {
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.confirmation-icon-link:hover {
+    transform: scale(1.1);
+}
+
+.confirmation-icon-placeholder {
+    width: 42px;
+    height: 40px;
+    background: #D9D9D9;
+    border-radius: 4px;
+}
+
+/* Breadcrumb Section */
+.confirmation-breadcrumb-section {
+    position: relative;
+    width: 100%;
+    height: 84px;
+    background: rgba(217, 217, 217, 0.5);
+    display: flex;
+    align-items: center;
+    z-index: 50;
+}
+
+.confirmation-breadcrumb-section .confirmation-container-responsive {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.confirmation-breadcrumb-section i {
+    font-size: 24px;
+    color: #000000;
+}
+
+.confirmation-breadcrumb-section span {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+    color: #000000;
+}
+
+/* Main Content */
+.confirmation-main-content {
+    position: relative;
+    width: 100%;
+    padding: 50px 0;
+    min-height: 400px;
+}
+
+.confirmation-main-content .confirmation-container-responsive {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Order Details Section */
+.confirmation-order-details {
+    width: 100%;
+    max-width: 1200px;
+    background: #FFFFFF;
+    box-shadow: 0px 1px 4px rgba(21, 34, 50, 0.08);
+    border-radius: 6px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-sizing: border-box;
+}
+
+/* Order Table Header */
+.confirmation-table-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 2px solid #D7DBEC;
+    margin-bottom: 20px;
+}
+
+.confirmation-table-header .header-item {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 20px;
+    color: #000000;
+}
+
+/* Order Table Row */
+.confirmation-table-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #D7DBEC;
+    align-items: center;
+}
+
+.confirmation-table-row .row-item {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    color: #131523;
+}
+
+/* Results Count */
+.confirmation-results-count {
+    position: absolute;
+    right: 28px;
+    bottom: 20px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+    text-align: right;
+    color: #5A607F;
+}
+
+/* Confirmation Message */
+.confirmation-message {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.confirmation-message-text {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 20px;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+/* Contact Admin Button */
+.confirmation-contact-button {
+    width: 380px;
+    height: 57px;
+    background: #D81316;
+    border-radius: 8px;
+    border: none;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 20px;
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: block;
+    margin: 0 auto;
+}
+
+.confirmation-contact-button:hover {
+    background: #b8111a;
+}
+
+/* Footer */
+.confirmation-footer {
+    position: relative;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 50px 0;
+    margin-top: 50px;
+}
+
+.confirmation-footer .confirmation-container-responsive {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.footer-company-info h3,
+.footer-products h4,
+.footer-contact h4 {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 22px;
+    color: #FFFFFF;
+    margin: 0 0 15px 0;
+}
+
+.footer-company-info p {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.footer-products ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-products li {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.social-icon .icon-placeholder {
+    width: 37px;
+    height: 30px;
+    background: #FFFFFF;
+    border-radius: 4px;
+}
+
+.footer-line {
+    grid-column: 1 / -1;
+    width: 100%;
+    height: 1px;
+    background: #FFFFFF;
+    margin: 30px 0 20px 0;
+}
+
+.copyright {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 18px;
+    color: #FFFFFF;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .confirmation-table-header,
+    .confirmation-table-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    
+    .confirmation-table-header .header-item,
+    .confirmation-table-row .row-item {
+        text-align: center;
+        padding: 5px 0;
+    }
+    
+    .confirmation-contact-button {
+        width: 100%;
+        max-width: 380px;
+    }
+}
+
+@media (max-width: 768px) {
+    .confirmation-header .confirmation-container-responsive {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+        height: auto;
+        padding: 15px 20px;
+    }
+    
+    .confirmation-main-navigation {
+        justify-content: center;
+        order: 3;
+        width: 100%;
+    }
+    
+    .confirmation-search-container {
+        order: 2;
+        width: 100%;
+        min-width: auto;
+    }
+    
+    .confirmation-search-form {
+        width: 100%;
+    }
+    
+    .confirmation-user-icons {
+        justify-content: center;
+        order: 4;
+    }
+    
+    .confirmation-main-content {
+        padding: 30px 0;
+    }
+    
+    .confirmation-order-details {
+        padding: 20px;
+        margin: 0 15px 20px;
+    }
+    
+    .confirmation-footer .confirmation-container-responsive {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+    
+    .confirmation-message-text {
+        font-size: 14px;
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .confirmation-main-navigation {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .confirmation-main-navigation .nav-item {
+        text-align: center;
+        padding: 0.5rem;
+    }
+    
+    .confirmation-user-icons {
+        gap: 0.5rem;
+    }
+    
+    .confirmation-order-details {
+        margin: 0 10px 15px;
+        padding: 15px;
+    }
+    
+    .confirmation-table-header .header-item,
+    .confirmation-table-row .row-item {
+        font-size: 14px;
+    }
+    
+    .confirmation-contact-button {
+        width: calc(100% - 40px);
+        margin: 0 20px;
+    }
+}

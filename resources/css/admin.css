@@ -1,0 +1,99 @@
+/* Dashboard */
+
+body {
+    position: relative;
+    width: 1440px;
+    height: 650px;
+    background: #FFF6F4;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 12px;
+    gap: 10px;
+    background: #FFFFFF;
+    box-shadow: 0px 1px 4px rgba(21, 34, 50, 0.08);
+    border-radius: 6px;
+}
+
+.dashboard-title {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 36px;
+    color: #131523;
+}
+
+.orders-chart {
+    position: absolute;
+    height: 425px;
+    left: 20px;
+    right: 41.67%;
+    top: 220px;
+    background: #FFFFFF;
+    box-shadow: 0px 1px 4px rgba(21, 34, 50, 0.08);
+    border-radius: 6px;
+}
+
+.orders-chart .title {
+    position: absolute;
+    width: 116px;
+    height: 24px;
+    left: 28px;
+    top: 28px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    color: #131523;
+}
+
+.top-products {
+    position: absolute;
+    height: 417px;
+    left: 60.62%;
+    right: 1.88%;
+    top: 220px;
+    background: #FFFFFF;
+    box-shadow: 0px 1px 4px rgba(21, 34, 50, 0.08);
+    border-radius: 6px;
+}
+
+.top-products .title {
+    position: absolute;
+    width: 119px;
+    height: 24px;
+    left: 28px;
+    top: 28px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    color: #131523;
+}
+
+.left-nav {
+    position: absolute;
+    width: 250px;
+    height: 1106px;
+    left: 0px;
+    top: 68px;
+    background: #192355;
+    backdrop-filter: blur(4px);
+}
+
+.top-nav {
+    position: absolute;
+    height: 68px;
+    left: 0%;
+    right: 0%;
+    top: 0px;
+    background: #17245f;
+    box-shadow: 0px 1px 4px rgba(21, 34, 50, 0.08);
+}
